@@ -1,0 +1,10 @@
+# navigate to where the folder is
+cd path/to/event_rentals_site
+
+# initialize and push to GitHub
+git init
+git add .
+git commit -m "Initial upload of event rentals site"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/event-rentals-site.git
+git push -u origin main
